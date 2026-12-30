@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        framework: [astro, vite, gatsby, hexo]
+        framework: [astro, vite, gatsby, hexo, nuxt]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5

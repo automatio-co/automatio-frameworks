@@ -1,0 +1,52 @@
+{
+  "name": "hono-automatio",
+  "version": "0.1.0",
+  "description": "Hono middleware for Automatio: web search, page reading, screenshots and AI agent tasks in your handlers",
+  "keywords": [
+    "hono",
+    "hono-middleware",
+    "automatio",
+    "ai-agent",
+    "web-search",
+    "screenshot"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/automatio-frameworks.git",
+    "directory": "packages/hono"
+  },
+  "bugs": "https://github.com/automatio-co/automatio-frameworks/issues",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "hono": ">=4"
+  },
+  "devDependencies": {
+    "hono": "^4"
+  }
+}
