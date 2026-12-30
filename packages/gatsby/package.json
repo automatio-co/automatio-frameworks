@@ -1,0 +1,42 @@
+{
+  "name": "gatsby-source-automatio",
+  "version": "0.1.0",
+  "description": "Gatsby source plugin for Automatio: web pages as Markdown and web search results as GraphQL nodes",
+  "keywords": [
+    "gatsby",
+    "gatsby-plugin",
+    "gatsby-source-plugin",
+    "automatio",
+    "markdown"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/automatio-frameworks.git",
+    "directory": "packages/gatsby"
+  },
+  "bugs": "https://github.com/automatio-co/automatio-frameworks/issues",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "gatsby": ">=5"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "gatsby-node.mjs"
+  ]
+}

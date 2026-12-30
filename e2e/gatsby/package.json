@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "GATSBY_TELEMETRY_DISABLED=1 gatsby build"
+  },
+  "dependencies": {
+    "gatsby": "^5",
+    "react": "^18",
+    "react-dom": "^18"
+  }
+}

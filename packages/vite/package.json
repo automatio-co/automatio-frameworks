@@ -1,0 +1,58 @@
+{
+  "name": "vite-plugin-automatio",
+  "version": "0.1.0",
+  "description": "Vite plugin for Automatio: import the Markdown of a web page at build time",
+  "keywords": [
+    "vite-plugin",
+    "rolldown-plugin",
+    "vite",
+    "automatio",
+    "markdown"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/automatio-frameworks.git",
+    "directory": "packages/vite"
+  },
+  "bugs": "https://github.com/automatio-co/automatio-frameworks/issues",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "vite": ">=5"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./client": {
+      "types": "./client.d.ts"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "client.d.ts"
+  ],
+  "compatiblePackages": {
+    "rollup": {
+      "type": "incompatible",
+      "reason": "Uses Vite's plugin API"
+    }
+  }
+}

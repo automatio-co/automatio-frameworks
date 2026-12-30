@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "hexo generate"
+  },
+  "dependencies": {
+    "hexo": "^8",
+    "hexo-renderer-marked": "^7",
+    "hexo-generator-index": "^4",
+    "hexo-theme-landscape": "^1",
+    "hexo-renderer-ejs": "^2"
+  },
+  "hexo": {}
+}

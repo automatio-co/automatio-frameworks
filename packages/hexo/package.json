@@ -1,0 +1,41 @@
+{
+  "name": "hexo-tag-automatio",
+  "version": "0.1.0",
+  "description": "Hexo tag plugin for Automatio: put the text of a web page into a post at build time",
+  "keywords": [
+    "hexo",
+    "hexo-plugin",
+    "hexo-tag",
+    "automatio",
+    "markdown"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/automatio-frameworks.git",
+    "directory": "packages/hexo"
+  },
+  "bugs": "https://github.com/automatio-co/automatio-frameworks/issues",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "hexo": ">=7"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib.js"
+  ]
+}
