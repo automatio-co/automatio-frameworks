@@ -1,9 +1,0 @@
----
-import { getCollection, render } from "astro:content";
-const [page] = await getCollection("pages");
-const results = await getCollection("news");
-const { Content } = await render(page);
----
-<h1>{page.data.title}</h1>
-<Content />
-<ul>{results.map((r) => <li><a href={r.data.url}>{r.data.title}</a></li>)}</ul>
